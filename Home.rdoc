@@ -1,0 +1,7 @@
+                                                  **NFV-SDN-openEPC**
+
+OpenEPC enables prototyping of IP connectivity related features like QoS and charging, mobility management, access and security for 3GPP and non-3GPP wireless technologies including 3GPP Long Term Evolution (LTE). It supports the new paradigms such as Machine Type Communication, Mobile Clouds, and IP Multimedia Subsystem (IMS).
+
+The OpenEPC toolkit offers a self-contained environment running on of-the-shelf hardware for starting testbed setups of Evolved Packet Core systems. The testbeds enable developers to prototype, to measure, to test or to simply perform research for future mobile applications and for optimizing core network functionality towards realisation of 5G.    
+
+Our project aims to demonstrate an abstraction of these 3 concepts using phantomnet's resources (openEPC) via emulab's testbed.
